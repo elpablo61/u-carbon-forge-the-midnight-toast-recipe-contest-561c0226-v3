@@ -1,3 +1,5 @@
+// Entrypoint contract: write the finished recipe text to entry.txt
+// inside MAKEFUN_OUTPUT_DIR (default /output). No other output.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
